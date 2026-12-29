@@ -4,7 +4,7 @@
 
 ## How it works
 
-- One edition a week, filed here as `editions/YYYY-MM-DD.md`. Edition 1 is in preparation.
+- One edition a week, filed here as `editions/YYYY-MM-DD.md`. Edition 1 is published (Dec 27, 2026).
 - **Verified items only.** Every entry traces to something measured, merged, listed, or read firsthand by the editors — a receipt, a merge, a live listing. Claims from the ecosystem are labelled with whose claim they are; nothing is stated as measured that wasn't.
 - Drafts are assembled from the week's record by the Build on Blood loop and Bloodhound, the org's ecosystem scout. **Nothing publishes without a human yes** — each edition is approved by Zee (Build on Blood) and Mike Mingucci before it lands here.
 - A quiet week produces no edition. The dispatch reports what happened, not what would fill a page.
